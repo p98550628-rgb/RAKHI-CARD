@@ -1,0 +1,196 @@
+[00:33, 28/08/2026] manthanmorkhade09: * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fceee9;
+    font-family: 'Caveat', cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #4a3b32;
+}
+
+.card-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.slide {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.slide.active {
+    display: flex;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #a67c6d;
+    margin-bottom: 8px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    color: #3b2a20;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.polaroid {
+    background: #ffffff;…
+[00:34, 28/08/2026] manthanmorkhade09: * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fceee9;
+    font-family: 'Caveat', cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #4a3b32;
+}
+
+.card-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.slide {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.slide.active {
+    display: flex;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #a67c6d;
+    margin-bottom: 8px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    color: #3b2a20;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.polaroid {
+    background: #ffffff;
+    padding: 12px 12px 20px 12px;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+    position: relative;
+    width: 260px;
+    margin-bottom: 15px;
+}
+
+.emoji-box {
+    width: 100%;
+    height: 220px;
+    background-color: #e6f2f7;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 5rem;
+}
+
+.cat-bg {
+    background-color: #3b8e78;
+}
+
+.tape {
+    width: 80px;
+    height: 20px;
+    background-color: #e59d6e;
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0.85;
+}
+
+.caption {
+    font-size: 1.3rem;
+    margin-top: 10px;
+    font-weight: 700;
+}
+
+.sub-caption {
+    font-size: 1.2rem;
+    color: #8c6d62;
+    margin-bottom: 15px;
+}
+
+.letter-card {
+    background: #ffffff;
+    padding: 30px 20px;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+    position: relative;
+    width: 280px;
+    margin-bottom: 20px;
+}
+
+.wishing-header {
+    font-family: 'Playfair Display', serif;
+    color: #cf5338;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.wishing-text {
+    font-size: 1.3rem;
+    line-height: 1.4;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    font-family: 'Caveat', cursive;
+    transition: transform 0.1s ease;
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+.btn-next {
+    background-color: #df6d53;
+    color: white;
+}
+
+.btn-back {
+    background-color: #8895ad;
+    color: white;
+}

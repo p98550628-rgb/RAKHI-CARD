@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Raksha Bandhan Ishuu..!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="card-container">
+        <!-- Slide 1 -->
+        <div class="card slide active" id="slide1">
+            <p class="subtitle">a little reminder for my pookie 🥭</p>
+            <h1>HAPPY RAKSHA<br>BANDHAN!</h1>
+            
+            <div class="polaroid">
+                <div class="tape"></div>
+                <!-- Replace bear.jpg with your image path -->
+                <img src="bear.jpg" alt="Teddy bear">
+                <p class="caption">look at this cute pookie 🎀🌸✨</p>
+            </div>
+            
+            <p class="sub-caption">yes, that's literally you.</p>
+            <button class="btn btn-next" onclick="nextSlide(2)">Continue &rarr;</button>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="card slide" id="slide2">
+            <h1>OUR MEMORY<br>CORNER</h1>
+            
+            <div class="polaroid">
+                <div class="tape"></div>
+                <!-- Replace cat.jpg with your image path -->
+                <img src="cat.jpg" alt="Funny cat">
+                <p class="caption">MY FAVORITE COUSIN 🎀🌸</p>
+            </div>
+
+            <div class="button-group">
+                <button class="btn btn-back" onclick="nextSlide(1)">&larr; Back</button>
+                <button class="btn btn-next" onclick="nextSlide(3)">Continue &rarr;</button>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="card slide" id="slide3">
+            <div class="letter-card">
+                <div class="tape"></div>
+                <h1 class="wishing-header">Happy Rakhi<br>Ishuu..! ✨</h1>
+                <p class="wishing-text">
+                    So lucky to have you as my cousin and best friend.<br><br>
+                    Wishing you endless happiness, smiles, and tons of sweets today! ❤️
+                </p>
+            </div>
+            <button class="btn btn-back" onclick="nextSlide(2)">&larr; Back</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
